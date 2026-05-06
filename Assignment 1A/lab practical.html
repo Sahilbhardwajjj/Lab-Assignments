@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Registration</title>
+    <style>
+      /* General Setup */
+      body {
+        background-color: #121212; /* Switched to a cleaner dark theme */
+        color: #e0e0e0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.6;
+        margin: 20px;
+      }
+
+      /* Form Styling */
+      .abc {
+        border-style: solid;
+        border-width: 5px 2px; /* Thinned for better visual balance */
+        border-color: #3d3d3d;
+        border-radius: 8px;
+        padding: 10px;
+        text-shadow: 2px 2px #ff4444;
+      }
+
+      table {
+        background: rgba(255, 255, 255, 0.05); /* Slight glassmorphism feel */
+        padding: 20px;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="tel"],
+      select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 4px;
+        border: 1px solid #444;
+        background-color: #1e1e1e;
+        color: white;
+      }
+
+      /* Typography */
+      h1 {
+        text-align: center;
+      }
+      h2 {
+        text-decoration: underline;
+        word-spacing: -2px;
+      }
+
+      p {
+        padding: 20px; /* Reduced from 100px for usability */
+        border: 1px solid #444;
+        text-align: center;
+      }
+
+      /* Animation Section */
+      .sp {
+        font-size: 30px;
+        text-align: center;
+        border: 2px solid rgb(117, 10, 10);
+        text-transform: capitalize;
+        margin-top: 30px;
+        display: inline-block;
+        padding: 10px;
+        /* Animation set to a visible speed */
+        animation: rotate 5s linear infinite;
+      }
+
+      /* FIXED: Added missing closing brace */
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1 class="abc">Employee Registration Form</h1>
+
+    <form>
+      <table cellpadding="5">
+        <tr>
+          <td>
+            <label for="fname"><b>First name *</b></label
+            ><br />
+            <input id="fname" name="First_Name" type="text" required />
+          </td>
+          <td>
+            <label for="lname"><b>Last name *</b></label
+            ><br />
+            <input id="lname" name="Last_Name" type="text" required />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <label for="email"><b>Email *</b></label
+            ><br />
+            <input id="email" name="Email_Address" type="email" required />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <label for="portfolio"><b>Portfolio website</b></label
+            ><br />
+            <input
+              id="portfolio"
+              name="Portfolio"
+              type="url"
+              placeholder="https://..."
+            />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <label for="pos"><b>Position you are applying for *</b></label
+            ><br />
+            <input id="pos" name="Position" type="text" required />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="salary"><b>Salary requirements</b></label
+            ><br />
+            <input id="salary" name="Salary" type="text" />
+          </td>
+          <td>
+            <label for="start"><b>When can you start?</b></label
+            ><br />
+            <input id="start" name="StartDate" type="date" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="phone"><b>Phone *</b></label
+            ><br />
+            <input id="phone" name="Phone" type="tel" required />
+          </td>
+          <td>
+            <label><b>Experience Level</b></label
+            ><br />
+            <select name="dropdown">
+              <option value="Fresher" selected>Fresher</option>
+              <option value="Experienced">Experienced</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <label><b>Upload resume</b></label
+            ><br />
+            <input type="file" name="fileupload" accept=".pdf" />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align: center; padding-top: 20px">
+            <input type="hidden" name="pagename" value="10" />
+            <input
+              type="submit"
+              value="Submit"
+              style="padding: 10px 20px; cursor: pointer"
+            />
+            <input
+              type="reset"
+              value="Reset"
+              style="padding: 10px 20px; cursor: pointer"
+            />
+          </td>
+        </tr>
+      </table>
+    </form>
+
+    <hr style="margin: 40px 0; border: 0; border-top: 1px solid #444" />
+
+    <h1>Border and Padding Property</h1>
+    <p>This paragraph demonstrates padding and border layout.</p>
+
+    <div style="text-align: center">
+      <div class="sp">Rotating</div>
+    </div>
+  </body>
+</html>
